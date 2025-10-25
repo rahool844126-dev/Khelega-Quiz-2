@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Khelega Quiz",
+  "description": "A dynamic, mobile-friendly quiz application that generates personalized quizzes on any topic in either English or Hindi using the Gemini API. Features include a progress bar and score tracking for an engaging user experience.",
+  "requestFramePermissions": []
+}
